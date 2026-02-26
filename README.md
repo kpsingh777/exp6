@@ -1,0 +1,6 @@
+![image alt](https://github.com/kpsingh777/exp6/blob/dc534c709ee1bcaac43fd949a1f817c0a54738b4/Screenshot%202026-02-26%20104606.png)
+![image alt](https://github.com/kpsingh777/exp6/blob/dc534c709ee1bcaac43fd949a1f817c0a54738b4/Screenshot%202026-02-26%20104627.png)
+![image alt](https://github.com/kpsingh777/exp6/blob/dc534c709ee1bcaac43fd949a1f817c0a54738b4/Screenshot%202026-02-26%20104756.png)
+![image alt](https://github.com/kpsingh777/exp6/blob/dc534c709ee1bcaac43fd949a1f817c0a54738b4/Screenshot%202026-02-26%20104828.png)
+![image alt](https://github.com/kpsingh777/exp6/blob/dc534c709ee1bcaac43fd949a1f817c0a54738b4/Screenshot%202026-02-26%20104901.png)
+![image_alt](https://github.com/kpsingh777/exp6/blob/dc534c709ee1bcaac43fd949a1f817c0a54738b4/Screenshot%202026-02-26%20104939.png)
